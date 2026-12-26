@@ -30,9 +30,6 @@ class Generator(nn.Module):
                 block.activation_checkpointing = config.get('activation_checkpointing', False)
 
     def forward(self, labels, noise, head=True):
-        # Preserve the original wrapper's RNG draws, including its zero-weight
-        # reconstruction coefficient. This allows paired legacy comparisons.
-        torch.rand((len(noise), 1, 1), device='cpu').to(noise.device)
         if self.extra_tokens:
             prefix = torch.randn(len(noise), self.extra_tokens, self.channels,
                                  device=noise.device, dtype=noise.dtype)

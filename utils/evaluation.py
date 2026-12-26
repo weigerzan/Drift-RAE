@@ -13,8 +13,7 @@ from utils.runtime import barrier
 @torch.no_grad()
 def generate(generator, labels, cfg):
     net = generator.module if hasattr(generator, 'module') else generator
-    template = torch.randn(len(labels), net.tokens, net.channels, device=labels.device)
-    noise = torch.randn_like(template)
+    noise = torch.randn(len(labels), net.tokens, net.channels, device=labels.device)
     patches, _, projected = generator(labels, noise, head=(cfg != 1.))
     return patches if cfg == 1. else patches+(cfg-1.)*(patches-projected)
 
