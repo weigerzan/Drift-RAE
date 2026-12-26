@@ -17,14 +17,13 @@ def drifting_loss(fake, positive, temperature, perturb=True):
         noise = noise/noise.norm(dim=-1, keepdim=True)
         radius = -temperature*torch.log(1-torch.rand_like(noise[..., :1]))
         query = x+noise*radius
-    # The field is a stop-gradient target. Keep the original global field
-    # normalization across all classes/tokens; do not split a class field.
     with torch.no_grad():
         pos = torch.softmax(-torch.cdist(query.detach(), y)/temperature, dim=-1)
         distances = torch.cdist(query.detach(), x.detach())
         mask = torch.eye(x.shape[-2], device=x.device)*1e6
         neg = torch.softmax(-(distances+mask)/temperature, dim=-1)
         field = pos@y - neg@x.detach()
+        # Average the field norm over tokens, classes and samples on this rank.
         normalizer = field.norm(dim=-1).mean()
         if not torch.isfinite(normalizer) or normalizer <= 0:
             raise FloatingPointError('Non-finite or degenerate drifting field.')

@@ -25,7 +25,6 @@ def learning_rate(step, config):
     if step < warmup:
         return config['learning_rate']*((step+1)/warmup)
     if schedule == 'linear':
-        # Match LambdaLR's zero-based indexing in the original training loop.
         progress = min(1., (step-warmup)/max(1, config['steps']-warmup))
         base = config['learning_rate']
         return base * (1 - (1 - config['final_learning_rate']/base) * progress)

@@ -47,7 +47,6 @@ def load(filename, generator, optimizer, config, replay, rank, world):
     for key in ['model', 'training', 'data', 'seed', 'tf32', 'paths']:
         before, after = previous[key], config[key]
         if key == 'training':
-            # Older snapshots always used cosine decay.
             before = {'lr_schedule': 'cosine', **before}
             after = {'lr_schedule': 'cosine', **after}
         ignored = {'data': {'index'}, 'training': {'save_every'}}.get(key, set())
