@@ -1,0 +1,11 @@
+# All paths are relative to the repository root.
+flow_checkpoint: assets/checkpoints/flow_rae_256.pt
+student_checkpoint: assets/checkpoints/XL-256/weights.pt
+encoder: assets/rae/encoder
+decoder: assets/rae/decoder.pt
+latent_stats: assets/rae/stats.pt
+inception: assets/metrics/inception.pt
+dinov2_repo: third_party/dinov2
+dinov2_weights: assets/metrics/dinov2_vitl14.pt
+real_stats: assets/metrics/imagenet256.pt
+imagenet: data/imagenet_train

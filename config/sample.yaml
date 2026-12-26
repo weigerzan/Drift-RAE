@@ -1,0 +1,15 @@
+seed: 2026
+tf32: true
+output: outputs/sample
+checkpoint: null  # Defaults to student_checkpoint in config/paths.yaml.
+num_samples: 50000
+batch_size: 32
+cfg: 1.4
+metrics: [FID, FD_DINOv2]
+save_images: false
+low_memory: false
+model:
+  repa_layers: [8, 14]
+  projector_dim: 2048
+  registers: 4
+  activation_checkpointing: false

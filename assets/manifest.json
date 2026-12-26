@@ -1,0 +1,55 @@
+{
+  "dinov2_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "files": [
+    {
+      "path": "assets/checkpoints/flow_rae_256.pt",
+      "bytes": 3355251584,
+      "sha256": "fa5e0b0d4b1977a59908a87ec4c3c8a67ba2372f570028924fac24850f9458ed"
+    },
+    {
+      "path": "assets/rae/decoder.pt",
+      "bytes": 1661589814,
+      "sha256": "5fedf7c9660476a709e122cef18385c917532914a23f034388e1c1a52bde2be6"
+    },
+    {
+      "path": "assets/rae/stats.pt",
+      "bytes": 787533,
+      "sha256": "84ede66def5e6e3f25679334dc89cf63b12aacb99cbf0f5ae7ed4ad3187f7e59"
+    },
+    {
+      "path": "assets/metrics/dinov2_vitl14.pt",
+      "bytes": 1217586395,
+      "sha256": "d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428"
+    },
+    {
+      "path": "assets/metrics/inception.pt",
+      "bytes": 108949747,
+      "sha256": "0cc3c7bd75056d25e46cba549dc184522069b81e9787eff6df84f397bd52a5ef"
+    },
+    {
+      "path": "assets/rae/encoder/preprocessor_config.json",
+      "bytes": 436,
+      "sha256": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+    },
+    {
+      "path": "assets/rae/encoder/config.json",
+      "bytes": 1002,
+      "sha256": "6af60aa760138fc90db0ba37b7701730b140b9bf1742514412d03050e72bf7e0"
+    },
+    {
+      "path": "assets/rae/encoder/model.safetensors",
+      "bytes": 346358296,
+      "sha256": "7a6f7b3b9fa4b8732e707476a03cd6cdce210048582f21aafb7991c17d98e362"
+    },
+    {
+      "path": "assets/checkpoints/XL-256/weights.pt",
+      "bytes": 3403702937,
+      "sha256": "e794973c15f7486bdc2b614f8254b28fca9b4b6c3f0ea80f2ddf303c3a671dd2"
+    },
+    {
+      "path": "assets/metrics/imagenet256.pt",
+      "bytes": 20987233,
+      "sha256": "0abc44f4e2bacb738e289ac886ff53b71ad2ddb528dc70ebb3f73edd644a1303"
+    }
+  ]
+}
