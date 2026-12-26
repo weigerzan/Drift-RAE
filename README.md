@@ -4,8 +4,6 @@ PyTorch implementation of [**Distilling Drifting Transformers with Representatio
 
 Jiawei Zhang, Mengfei Xia, Gen Li, Yuantao Gu
 
-![One-step ImageNet samples from Drift-RAE XL at 256 pixels](assets/preview.png)
-
 ## Setup
 
 Use Python 3.12 and a CUDA GPU on Linux.
