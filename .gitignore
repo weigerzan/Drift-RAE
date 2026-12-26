@@ -19,6 +19,7 @@ outputs/*
 !outputs/.gitkeep
 
 # Local validation and credentials
+/tests/
 /ACCEPTANCE.md
 /acceptance_results.json
 .env.*
